@@ -1,0 +1,49 @@
+spaceship game notes (starsector, reddit.com/r/DestroyMyGame/comments/1id0bti/what_would_make_this_better_tiny_space,  
+World
+
+Entities
+-asteroids
+-enemies(shooting(fast, long), blowup, crowding, healing) -- neutral dudes who only attack those who atack first
+-player can switch to use enemies so the player and enemy are the same entitiy type
+-player helpers(shooting(fast, long), blowup, healing)
+-drops/exp
+-camera
+
+Data
+-positions + velocities + acceleration + friction + collisions & distance checks + collision resolution across arbitrarily placed objects
+	-mass for objects based on inventory + size or somthing??? 
+-position updating
+-quadtree thingy?
+
+Menu
+-gui or some shit (clay?)
+
+Sounds
+-shooting, movement, destructrion, collision
+
+
+werid ideas
+-timestop?, targeting multiple entities & shooting em or hacking
+-asteroid mining, entity "beleived ownage" of items/other entities -- pirates could feel the need to own your slave drone, and hack it or something to gain real ownership.
+-entity inventory
+-personalities for objects (defensive, offensive, visibility, stealthyness, hardwork, bitchy)
+-could grapple onto asteroids or enemy ship (pull towards eachother equally, but stuff liek asteroids have more mass so you get pulled to them more)
+-realistic gravity
+
+
+Components
+-physics data (pos, vel, acl, mass)
+-shape (points?, radius, size)
+-material (density, strength, value)
+-visual (texture/sprite, shader effects?, 
+-camera?
+-relations (friendly, neutral, enemy entities)
+-inventory (items w mass ig, imagine attaching a component to yourself but it also does in in code!!!
+
+Systems
+-Entity decision making (autonomous?)
+-player input handling
+-updateposition + collision handling
+
+Tinyer Things to make before
+-ECS, Boids, Pickup inventory management (exp orbs that fly at you but break into a bunch of particles when they hit you), camera switcher, simple spaceship movement (maybe you dont need friction, just have the player apply a little airbrake whenever your not moving), polygon collision, destructible shit, quadtree

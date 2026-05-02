@@ -1,0 +1,17 @@
+Things to add:
+
+-enemies
+    bomber
+    melee
+    ranger
+    shotgunner
+
+-player
+    recoil / velocity
+    gun types
+
+particles
+
+menu to change colors?
+
+sounds / music
